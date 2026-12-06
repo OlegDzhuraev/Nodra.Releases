@@ -1,4 +1,4 @@
-![GitHub last commit](https://img.shields.io/badge/version-0.5.0-blue)
+![GitHub last commit](https://img.shields.io/badge/version-0.6.0-blue)
 
 # Nodra
 
