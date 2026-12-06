@@ -6,7 +6,7 @@
 
 Nodra is a standalone desktop app for creating procedural meshes, terrains, and vegetation. Connect generators and modifiers, adjust their parameters, and inspect the result in a live 3D preview. Export your geometry for use in a game engine, renderer, or 3D printing workflow.
 
-[Official website](https://nodra3d.com) · [Download releases](https://github.com/OlegDzhuraev/Nodra.Releases/releases) · [Unity plugin](https://github.com/OlegDzhuraev/nodra)
+[Official website](https://nodra3d.com) · [Download v0.6.0](https://github.com/OlegDzhuraev/Nodra.Releases/releases/tag/v0.6.0) · [Unity plugin](https://github.com/OlegDzhuraev/nodra)
 
 ![Nodra's visual graph editor with connected branch and tube generators and a live 3D tree preview](docs/images/graph-editor.png)
 
@@ -66,18 +66,18 @@ See the [CLI cheatsheet](https://nodra3d.com/cheatsheet.html) for commands and o
 
 ## Download and run
 
-Open the [Releases page](https://github.com/OlegDzhuraev/Nodra.Releases/releases) and choose the standalone app package for your platform:
+Download **Nodra 0.6.0** for your platform, or open the [release notes](https://github.com/OlegDzhuraev/Nodra.Releases/releases/tag/v0.6.0):
 
 | Platform | Package |
 | --- | --- |
-| Windows x64 | `Nodra-<version>-win-x64.zip` — extract the entire archive and run `Nodra.Standalone.exe`. |
-| macOS Apple Silicon | `Nodra-<version>.dmg` — open the disk image and copy `Nodra.app` to Applications. |
-| Linux x64 | `Nodra-<version>-linux-x64.tar.gz` — extract the archive and run `Nodra.Standalone`. |
+| Windows x64 | [Nodra-Standalone-0.6.0-win-x64.zip](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.6.0/Nodra-Standalone-0.6.0-win-x64.zip) — extract the entire archive and run `Nodra.Standalone.exe`. |
+| macOS Apple Silicon | [Nodra-Standalone-0.6.0-osx-arm64.dmg](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.6.0/Nodra-Standalone-0.6.0-osx-arm64.dmg) — open the disk image and copy `Nodra.app` to Applications. |
+| Linux x64 | [Nodra-Standalone-0.6.0-linux-x64.tar.gz](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.6.0/Nodra-Standalone-0.6.0-linux-x64.tar.gz) — extract the archive and run `Nodra.Standalone`. |
 
 Keep the accompanying libraries and resource folders with the executable. See each release's notes for the files included in that release.
 
 ## About this repository
 
-This repository distributes releases of the **Nodra standalone app** and **Nodra Core**, the geometry library for integration with game and rendering engines. Core packages are named `Nodra_Core-<version>-<platform>`; choose a standalone app package if you want the visual editor.
+This repository distributes releases of the **Nodra standalone app** and **Nodra Core**, the geometry library for integration with game and rendering engines. Core packages are named `Nodra-Core-<version>-<platform>`; choose a standalone app package if you want the visual editor.
 
 Source code is not included in this repository. For the Unity plugin's source code and integration information, visit [OlegDzhuraev/nodra](https://github.com/OlegDzhuraev/nodra).
