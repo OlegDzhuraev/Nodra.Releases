@@ -6,7 +6,7 @@
 
 Nodra is a standalone desktop app for creating procedural meshes, terrains, and vegetation. Connect generators and modifiers, adjust their parameters, and inspect the result in a live 3D preview. Export your geometry for use in a game engine, renderer, or 3D printing workflow.
 
-[Official website](https://nodra3d.com) · [Download v0.6.0](https://github.com/OlegDzhuraev/Nodra.Releases/releases/tag/v0.6.0) · [Unity plugin](https://github.com/OlegDzhuraev/nodra)
+[Official website](https://nodra3d.com) · [Download](https://github.com/OlegDzhuraev/Nodra.Releases/releases) · [Unity plugin](https://github.com/OlegDzhuraev/nodra)
 
 ![Nodra's visual graph editor with connected branch and tube generators and a live 3D tree preview](docs/images/graph-editor.png)
 
@@ -66,7 +66,7 @@ See the [CLI cheatsheet](https://nodra3d.com/cheatsheet.html) for commands and o
 
 ## Download and run
 
-Download **Nodra 0.6.0** for your platform, or open the [release notes](https://github.com/OlegDzhuraev/Nodra.Releases/releases/tag/v0.6.0):
+Download **Nodra** for your platform, or open the [release notes](https://github.com/OlegDzhuraev/Nodra.Releases/releases):
 
 | Platform | Package |
 | --- | --- |
