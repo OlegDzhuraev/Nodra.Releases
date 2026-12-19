@@ -70,7 +70,7 @@ Download **Nodra** for your platform, or open the [release notes](https://github
 
 | Platform | Package |
 | --- | --- |
-| Windows x64 | [Nodra-Standalone-0.8.6-win-x64.zip](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Standalone-0.8.6-win-x64.zip) — extract the entire archive and run `Nodra.Standalone.exe`. |
+| Windows x64 | [Nodra-Setup-0.8.6-win-x64.exe](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Setup-0.8.6-win-x64.exe) — run the installer. Or [Nodra-Standalone-0.8.6-win-x64.zip](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Standalone-0.8.6-win-x64.zip) — extract the entire archive and run `Nodra.Standalone.exe`. |
 | macOS Apple Silicon | [Nodra-Standalone-0.8.6-osx-arm64.dmg](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Standalone-0.8.6-osx-arm64.dmg) — open the disk image and copy `Nodra.app` to Applications. |
 | Linux x64 | [Nodra-Standalone-0.8.6-linux-x64.tar.gz](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Standalone-0.8.6-linux-x64.tar.gz) — extract the archive and run `Nodra.Standalone`. |
 
