@@ -1,0 +1,539 @@
+{
+  "Kind": "Standard",
+  "Thumbnail": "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",
+  "Nodes": [
+    {
+      "type": "LineGenerator",
+      "InputCount": 3,
+      "InputTypes": [
+        "Vector3",
+        "Vector3",
+        "Int"
+      ],
+      "Start": {
+        "X": -3,
+        "Y": 0,
+        "Z": 0
+      },
+      "End": {
+        "X": 3,
+        "Y": 0,
+        "Z": 0
+      },
+      "PointCount": 7,
+      "Id": "5b18c94ccee14047b3c01f7bd9620dab",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputType": "Geometry",
+      "OutputTypes": [
+        "Geometry"
+      ],
+      "OutputLabels": [
+        "Geometry"
+      ],
+      "InputLabels": [
+        "Start",
+        "End",
+        "PointCount"
+      ],
+      "Position": {
+        "X": 0,
+        "Y": 0
+      },
+      "Enabled": true
+    },
+    {
+      "type": "BoxGenerator",
+      "InputCount": 1,
+      "InputTypes": [
+        "Vector3"
+      ],
+      "Size": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6
+      },
+      "Id": "b16853f7d8a3497da4893162dafa52cf",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputType": "Geometry",
+      "OutputTypes": [
+        "Geometry"
+      ],
+      "OutputLabels": [
+        "Geometry"
+      ],
+      "InputLabels": [
+        "Size"
+      ],
+      "Position": {
+        "X": 10.243797,
+        "Y": 747.07007
+      },
+      "Enabled": true
+    },
+    {
+      "type": "InstanceOnPoints",
+      "MutatesGeometryInput": false,
+      "InputCount": 5,
+      "InputTypes": [
+        "Geometry",
+        "Geometry",
+        "Vector3",
+        "Vector3",
+        "Bool"
+      ],
+      "OutputType": "Instances",
+      "InputLabels": [
+        "Points",
+        "Instance",
+        "RotationEulerDegrees",
+        "Scale",
+        "Selection"
+      ],
+      "RotationEulerDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Selection": true,
+      "Id": "4e27daca5aba4268844c36d4b5951df0",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Instances"
+      ],
+      "OutputLabels": [
+        "Instances"
+      ],
+      "Position": {
+        "X": 700,
+        "Y": 0
+      },
+      "Enabled": true
+    },
+    {
+      "type": "Index",
+      "MutatesGeometryInput": false,
+      "InputCount": 1,
+      "InputTypes": [
+        "Geometry"
+      ],
+      "OutputType": "Int",
+      "Id": "73869d3efe4d4b138327fdd3bde4eb15",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Int"
+      ],
+      "OutputLabels": [
+        "Int"
+      ],
+      "InputLabels": [
+        "In"
+      ],
+      "Position": {
+        "X": 700,
+        "Y": 800
+      },
+      "Enabled": true
+    },
+    {
+      "type": "RandomValue",
+      "InputCount": 3,
+      "InputLabels": [
+        "Min",
+        "Max",
+        "Seed"
+      ],
+      "InputTypes": [
+        "Vector3",
+        "Vector3",
+        "Int"
+      ],
+      "OutputType": "Vector3",
+      "DataType": "Vector3",
+      "Min": 0,
+      "Max": 1,
+      "IntMin": 0,
+      "IntMax": 1,
+      "VectorMin": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6
+      },
+      "VectorMax": {
+        "X": 1.4,
+        "Y": 1.4,
+        "Z": 1.4
+      },
+      "BoolMin": false,
+      "BoolMax": true,
+      "Seed": 0,
+      "Id": "61af63375d2c418baaa31945679051de",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputTypes": [
+        "Vector3"
+      ],
+      "OutputLabels": [
+        "Vector3"
+      ],
+      "Position": {
+        "X": 1300,
+        "Y": 800
+      },
+      "Enabled": true
+    },
+    {
+      "type": "ScaleInstances",
+      "InputCount": 5,
+      "InputTypes": [
+        "Instances",
+        "Bool",
+        "Vector3",
+        "Vector3",
+        "Bool"
+      ],
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Center": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "LocalSpace": true,
+      "MutatesGeometryInput": false,
+      "OutputType": "Instances",
+      "InputLabels": [
+        "Instances",
+        "Selection",
+        "Scale",
+        "Center",
+        "LocalSpace"
+      ],
+      "Selection": true,
+      "Id": "9bca3691fcf34276a2a4b6554be68069",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Instances"
+      ],
+      "OutputLabels": [
+        "Instances"
+      ],
+      "Position": {
+        "X": 1300,
+        "Y": 0
+      },
+      "Enabled": true
+    },
+    {
+      "type": "RotateInstances",
+      "InputCount": 5,
+      "InputTypes": [
+        "Instances",
+        "Bool",
+        "Vector3",
+        "Vector3",
+        "Bool"
+      ],
+      "RotationEulerDegrees": {
+        "X": 0,
+        "Y": 30,
+        "Z": 0
+      },
+      "PivotPoint": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "LocalSpace": true,
+      "MutatesGeometryInput": false,
+      "OutputType": "Instances",
+      "InputLabels": [
+        "Instances",
+        "Selection",
+        "RotationEulerDegrees",
+        "PivotPoint",
+        "LocalSpace"
+      ],
+      "Selection": true,
+      "Id": "71518416067b4eec9fb9301e555c507d",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Instances"
+      ],
+      "OutputLabels": [
+        "Instances"
+      ],
+      "Position": {
+        "X": 2000,
+        "Y": 0
+      },
+      "Enabled": true
+    },
+    {
+      "type": "TranslateInstances",
+      "InputCount": 4,
+      "InputTypes": [
+        "Instances",
+        "Bool",
+        "Vector3",
+        "Bool"
+      ],
+      "Translation": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      },
+      "LocalSpace": false,
+      "MutatesGeometryInput": false,
+      "OutputType": "Instances",
+      "InputLabels": [
+        "Instances",
+        "Selection",
+        "Translation",
+        "LocalSpace"
+      ],
+      "Selection": true,
+      "Id": "e61dcce354424267ae185e72b9f417c9",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Instances"
+      ],
+      "OutputLabels": [
+        "Instances"
+      ],
+      "Position": {
+        "X": 2000,
+        "Y": 800
+      },
+      "Enabled": true
+    },
+    {
+      "type": "TransformInstances",
+      "InputCount": 6,
+      "InputTypes": [
+        "Instances",
+        "Bool",
+        "Vector3",
+        "Vector3",
+        "Vector3",
+        "Bool"
+      ],
+      "Translation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1
+      },
+      "RotationEulerDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 0.8,
+        "Z": 1
+      },
+      "LocalSpace": false,
+      "MutatesGeometryInput": false,
+      "OutputType": "Instances",
+      "InputLabels": [
+        "Instances",
+        "Selection",
+        "Translation",
+        "RotationEulerDegrees",
+        "Scale",
+        "LocalSpace"
+      ],
+      "Selection": true,
+      "Id": "abaeaaee5661480494119caa7a2a0d54",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Instances"
+      ],
+      "OutputLabels": [
+        "Instances"
+      ],
+      "Position": {
+        "X": 2700,
+        "Y": 800
+      },
+      "Enabled": true
+    },
+    {
+      "type": "RealizeInstances",
+      "InputCount": 1,
+      "InputTypes": [
+        "Instances"
+      ],
+      "Id": "dafebe2290984b0da527751c47b171cc",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputType": "Geometry",
+      "OutputTypes": [
+        "Geometry"
+      ],
+      "OutputLabels": [
+        "Geometry"
+      ],
+      "InputLabels": [
+        "In"
+      ],
+      "Position": {
+        "X": 3400,
+        "Y": 800
+      },
+      "Enabled": true
+    },
+    {
+      "type": "GeometryOutput",
+      "HasOutput": false,
+      "MeshName": "Instance Transform Demo",
+      "Id": "9760e199ccd54ff9a4b7eaecf793b208",
+      "ExternalStateFingerprint": null,
+      "InputCount": 1,
+      "MutatesGeometryInput": true,
+      "InputTypes": [
+        "Geometry"
+      ],
+      "OutputType": "Geometry",
+      "OutputTypes": [
+        "Geometry"
+      ],
+      "OutputLabels": [
+        "Geometry"
+      ],
+      "InputLabels": [
+        "In"
+      ],
+      "Position": {
+        "X": 4000,
+        "Y": 800
+      },
+      "Enabled": true
+    },
+    {
+      "type": "InstancesToPoints",
+      "InputCount": 2,
+      "InputTypes": [
+        "Instances",
+        "Bool"
+      ],
+      "OutputType": "Geometry",
+      "OutputLabels": [
+        "Points"
+      ],
+      "MutatesGeometryInput": false,
+      "InputLabels": [
+        "Instances",
+        "Selection"
+      ],
+      "Selection": true,
+      "Id": "0c1cff15096d4cdf9c3d8309e152f164",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Geometry"
+      ],
+      "Position": {
+        "X": 3400,
+        "Y": 1300
+      },
+      "Enabled": true
+    }
+  ],
+  "Edges": [
+    {
+      "FromNodeId": "5b18c94ccee14047b3c01f7bd9620dab",
+      "ToNodeId": "4e27daca5aba4268844c36d4b5951df0",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "b16853f7d8a3497da4893162dafa52cf",
+      "ToNodeId": "4e27daca5aba4268844c36d4b5951df0",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "73869d3efe4d4b138327fdd3bde4eb15",
+      "ToNodeId": "61af63375d2c418baaa31945679051de",
+      "ToPortIndex": 2,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "61af63375d2c418baaa31945679051de",
+      "ToNodeId": "9bca3691fcf34276a2a4b6554be68069",
+      "ToPortIndex": 2,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "4e27daca5aba4268844c36d4b5951df0",
+      "ToNodeId": "9bca3691fcf34276a2a4b6554be68069",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "9bca3691fcf34276a2a4b6554be68069",
+      "ToNodeId": "71518416067b4eec9fb9301e555c507d",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "71518416067b4eec9fb9301e555c507d",
+      "ToNodeId": "e61dcce354424267ae185e72b9f417c9",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "e61dcce354424267ae185e72b9f417c9",
+      "ToNodeId": "abaeaaee5661480494119caa7a2a0d54",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "abaeaaee5661480494119caa7a2a0d54",
+      "ToNodeId": "dafebe2290984b0da527751c47b171cc",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "dafebe2290984b0da527751c47b171cc",
+      "ToNodeId": "9760e199ccd54ff9a4b7eaecf793b208",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "abaeaaee5661480494119caa7a2a0d54",
+      "ToNodeId": "0c1cff15096d4cdf9c3d8309e152f164",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    }
+  ],
+  "Frames": [],
+  "Bookmarks": [],
+  "EditorView": {
+    "CenterX": 2094.8364,
+    "CenterY": 573.19635,
+    "Zoom": 0.48810038
+  },
+  "EmbeddedFiles": null
+}

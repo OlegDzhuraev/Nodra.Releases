@@ -1,0 +1,866 @@
+{
+  "Kind": "Standard",
+  "Thumbnail": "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",
+  "Nodes": [
+    {
+      "type": "BrickTexture",
+      "MutatesGeometryInput": false,
+      "InputCount": 11,
+      "InputTypes": [
+        "Geometry",
+        "Vector3",
+        "Color",
+        "Color",
+        "Color",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Vector",
+        "Color1",
+        "Color2",
+        "Mortar",
+        "Scale",
+        "MortarSize",
+        "MortarSmooth",
+        "Bias",
+        "BrickWidth",
+        "RowHeight"
+      ],
+      "OutputTypes": [
+        "Color",
+        "Float"
+      ],
+      "OutputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "Offset": 0.5,
+      "OffsetFrequency": 2,
+      "Squash": 1,
+      "SquashFrequency": 2,
+      "Color1": {
+        "X": 0.8,
+        "Y": 0.8,
+        "Z": 0.8,
+        "W": 1
+      },
+      "Color2": {
+        "X": 0.2,
+        "Y": 0.2,
+        "Z": 0.2,
+        "W": 1
+      },
+      "Mortar": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "Scale": 2,
+      "MortarSize": 0.016,
+      "MortarSmooth": 0.24,
+      "Bias": 0,
+      "BrickWidth": 0.5,
+      "RowHeight": 0.2,
+      "Id": "brick",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 40,
+        "Y": 100
+      },
+      "Enabled": true
+    },
+    {
+      "type": "Math",
+      "InputCount": 3,
+      "InputTypes": [
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "OutputType": "Float",
+      "InputLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "Operation": "OneMinus",
+      "RoundMode": "Round",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Id": "faces",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputTypes": [
+        "Float"
+      ],
+      "OutputLabels": [
+        "Float"
+      ],
+      "Position": {
+        "X": 640,
+        "Y": 100
+      },
+      "Enabled": true
+    },
+    {
+      "type": "DistanceTransform",
+      "MutatesGeometryInput": false,
+      "InputCount": 4,
+      "InputTypes": [
+        "Geometry",
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Mask",
+        "Threshold",
+        "Max Distance"
+      ],
+      "OutputType": "Float",
+      "OutputLabels": [
+        "Distance"
+      ],
+      "Mask": 0,
+      "Threshold": 0.5,
+      "MaxDistance": 0.06,
+      "Mode": "Signed",
+      "Metric": "Euclidean",
+      "Units": "UV",
+      "Wrap": "Repeat",
+      "Id": "sdf",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Float"
+      ],
+      "Position": {
+        "X": 1240,
+        "Y": 100
+      },
+      "Enabled": true
+    },
+    {
+      "type": "Bevel",
+      "MutatesGeometryInput": false,
+      "InputCount": 6,
+      "InputTypes": [
+        "Geometry",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Mask",
+        "Width",
+        "Height",
+        "Softness",
+        "Threshold"
+      ],
+      "OutputType": "Float",
+      "OutputTypes": [
+        "Float",
+        "Float",
+        "Float",
+        "Color"
+      ],
+      "OutputLabels": [
+        "Height",
+        "Edge Mask",
+        "Distance",
+        "Normal"
+      ],
+      "Mask": 0,
+      "Width": 0.014,
+      "Height": 0.62,
+      "Softness": 0.36,
+      "Threshold": 0.5,
+      "Direction": "Inside",
+      "Profile": "Round",
+      "Units": "UV",
+      "Wrap": "Repeat",
+      "Points": [
+        {
+          "X": 0,
+          "Y": 0
+        },
+        {
+          "X": 1,
+          "Y": 1
+        }
+      ],
+      "Id": "chamfer",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "Position": {
+        "X": 1240,
+        "Y": 917
+      },
+      "Enabled": true
+    },
+    {
+      "type": "NoiseTexture",
+      "MutatesGeometryInput": false,
+      "InputCount": 11,
+      "InputTypes": [
+        "Geometry",
+        "Vector3",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Bool"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Vector",
+        "W",
+        "Scale",
+        "Detail",
+        "Roughness",
+        "Lacunarity",
+        "Offset",
+        "Gain",
+        "Distortion",
+        "Seamless"
+      ],
+      "OutputTypes": [
+        "Float",
+        "Color"
+      ],
+      "OutputLabels": [
+        "Fac",
+        "Color"
+      ],
+      "Dimensions": "D2",
+      "Type": "FBM",
+      "Normalize": true,
+      "W": 0,
+      "Scale": 64,
+      "Detail": 3,
+      "Roughness": 0.56,
+      "Lacunarity": 2,
+      "Offset": 0,
+      "Gain": 1,
+      "Distortion": 0,
+      "Seamless": true,
+      "Id": "grit",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 40,
+        "Y": 2138
+      },
+      "Enabled": true
+    },
+    {
+      "type": "SlopeBlur",
+      "MutatesGeometryInput": false,
+      "InputCount": 6,
+      "InputTypes": [
+        "Geometry",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Int"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Source",
+        "Slope",
+        "Intensity",
+        "Mask",
+        "Samples"
+      ],
+      "OutputType": "Float",
+      "OutputLabels": [
+        "Result"
+      ],
+      "DataType": "Float",
+      "Mode": "Min",
+      "Wrap": "Repeat",
+      "NormalizeSlope": true,
+      "SourceValue": 0,
+      "SourceColor": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1,
+        "W": 1
+      },
+      "Slope": 0,
+      "Intensity": 2.8,
+      "Mask": 1,
+      "Samples": 8,
+      "Id": "erosion",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Float"
+      ],
+      "Position": {
+        "X": 1840,
+        "Y": 2138
+      },
+      "Enabled": true
+    },
+    {
+      "type": "NoiseTexture",
+      "MutatesGeometryInput": false,
+      "InputCount": 11,
+      "InputTypes": [
+        "Geometry",
+        "Vector3",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Bool"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Vector",
+        "W",
+        "Scale",
+        "Detail",
+        "Roughness",
+        "Lacunarity",
+        "Offset",
+        "Gain",
+        "Distortion",
+        "Seamless"
+      ],
+      "OutputTypes": [
+        "Float",
+        "Color"
+      ],
+      "OutputLabels": [
+        "Fac",
+        "Color"
+      ],
+      "Dimensions": "D2",
+      "Type": "FBM",
+      "Normalize": true,
+      "W": 0,
+      "Scale": 6,
+      "Detail": 4,
+      "Roughness": 0.63,
+      "Lacunarity": 2,
+      "Offset": 0,
+      "Gain": 1,
+      "Distortion": 0.1,
+      "Seamless": true,
+      "Id": "colonies",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 640,
+        "Y": 2138
+      },
+      "Enabled": true
+    },
+    {
+      "type": "MapRange",
+      "InputCount": 5,
+      "InputTypes": [
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "OutputType": "Float",
+      "Value": 0,
+      "FromMin": 0.385,
+      "FromMax": 0.595,
+      "ToMin": 0,
+      "ToMax": 1,
+      "Clamp": true,
+      "Id": "growth",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputTypes": [
+        "Float"
+      ],
+      "OutputLabels": [
+        "Float"
+      ],
+      "InputLabels": [
+        "Value",
+        "FromMin",
+        "FromMax",
+        "ToMin",
+        "ToMax"
+      ],
+      "Position": {
+        "X": 1240,
+        "Y": 2138
+      },
+      "Enabled": true
+    },
+    {
+      "type": "Math",
+      "InputCount": 3,
+      "InputTypes": [
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "OutputType": "Float",
+      "InputLabels": [
+        "A",
+        "B",
+        "Addend"
+      ],
+      "Operation": "MultiplyAdd",
+      "RoundMode": "Round",
+      "A": 0,
+      "B": 0.29,
+      "C": 0.47,
+      "Id": "velvet",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "MutatesGeometryInput": true,
+      "OutputTypes": [
+        "Float"
+      ],
+      "OutputLabels": [
+        "Float"
+      ],
+      "Position": {
+        "X": 1240,
+        "Y": 2859
+      },
+      "Enabled": true
+    },
+    {
+      "type": "HeightBlend",
+      "MutatesGeometryInput": false,
+      "InputCount": 7,
+      "InputTypes": [
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "InputLabels": [
+        "Height A",
+        "Height B",
+        "Mask",
+        "Amount",
+        "Contrast",
+        "Transition Width",
+        "Height Offset"
+      ],
+      "OutputType": "Float",
+      "OutputTypes": [
+        "Float",
+        "Float",
+        "Float"
+      ],
+      "OutputLabels": [
+        "Height",
+        "Blend Mask",
+        "Transition Mask"
+      ],
+      "Mode": "FillCavities",
+      "HeightA": 0,
+      "HeightB": 0,
+      "Mask": 1,
+      "Amount": 0.42,
+      "Contrast": 1,
+      "TransitionWidth": 0.28,
+      "HeightOffset": 0.04,
+      "Id": "blend",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "Position": {
+        "X": 2440,
+        "Y": 2138
+      },
+      "Enabled": true
+    },
+    {
+      "type": "NormalMap",
+      "MutatesGeometryInput": false,
+      "InputCount": 2,
+      "InputTypes": [
+        "Geometry",
+        "Float"
+      ],
+      "InputLabels": [
+        "Geometry",
+        "Height"
+      ],
+      "OutputType": "Color",
+      "HeightInput": "Float",
+      "Wrap": "Repeat",
+      "Height": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 0
+      },
+      "HeightValue": 0,
+      "Strength": 0.016,
+      "Id": "normal",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputTypes": [
+        "Color"
+      ],
+      "OutputLabels": [
+        "Color"
+      ],
+      "Position": {
+        "X": 40,
+        "Y": 3556
+      },
+      "Enabled": true
+    },
+    {
+      "type": "ImageOutput",
+      "MutatesGeometryInput": false,
+      "InputCount": 2,
+      "InputTypes": [
+        "Color",
+        "Float"
+      ],
+      "InputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "OutputTypes": [
+        "Color",
+        "Float"
+      ],
+      "OutputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "Name": "Relief",
+      "Width": 512,
+      "Height": 512,
+      "Format": "Png16",
+      "SingleChannelFac": false,
+      "Id": "height",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 640,
+        "Y": 4393
+      },
+      "Enabled": true
+    },
+    {
+      "type": "ImageOutput",
+      "MutatesGeometryInput": false,
+      "InputCount": 2,
+      "InputTypes": [
+        "Color",
+        "Float"
+      ],
+      "InputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "OutputTypes": [
+        "Color",
+        "Float"
+      ],
+      "OutputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "Name": "SignedDistance",
+      "Width": 512,
+      "Height": 512,
+      "Format": "Tiff32Float",
+      "SingleChannelFac": false,
+      "Id": "distance",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 40,
+        "Y": 4393
+      },
+      "Enabled": true
+    },
+    {
+      "type": "ImageOutput",
+      "MutatesGeometryInput": false,
+      "InputCount": 2,
+      "InputTypes": [
+        "Color",
+        "Float"
+      ],
+      "InputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "OutputTypes": [
+        "Color",
+        "Float"
+      ],
+      "OutputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "Name": "Moss",
+      "Width": 512,
+      "Height": 512,
+      "Format": "Png8",
+      "SingleChannelFac": true,
+      "Id": "mask",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 640,
+        "Y": 4894
+      },
+      "Enabled": true
+    },
+    {
+      "type": "ImageOutput",
+      "MutatesGeometryInput": false,
+      "InputCount": 2,
+      "InputTypes": [
+        "Color",
+        "Float"
+      ],
+      "InputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "OutputTypes": [
+        "Color",
+        "Float"
+      ],
+      "OutputLabels": [
+        "Color",
+        "Fac"
+      ],
+      "Name": "NormalGL",
+      "Width": 512,
+      "Height": 512,
+      "Format": "Png8",
+      "SingleChannelFac": false,
+      "Id": "gl",
+      "ExternalStateFingerprint": null,
+      "HasOutput": true,
+      "OutputType": "Geometry",
+      "Position": {
+        "X": 1240,
+        "Y": 4393
+      },
+      "Enabled": true
+    }
+  ],
+  "Edges": [
+    {
+      "FromNodeId": "brick",
+      "ToNodeId": "faces",
+      "ToPortIndex": 0,
+      "FromPortIndex": 1
+    },
+    {
+      "FromNodeId": "faces",
+      "ToNodeId": "sdf",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "faces",
+      "ToNodeId": "chamfer",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "chamfer",
+      "ToNodeId": "erosion",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "grit",
+      "ToNodeId": "erosion",
+      "ToPortIndex": 2,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "colonies",
+      "ToNodeId": "growth",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "grit",
+      "ToNodeId": "velvet",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "erosion",
+      "ToNodeId": "blend",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "velvet",
+      "ToNodeId": "blend",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "growth",
+      "ToNodeId": "blend",
+      "ToPortIndex": 2,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "blend",
+      "ToNodeId": "normal",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "blend",
+      "ToNodeId": "height",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "sdf",
+      "ToNodeId": "distance",
+      "ToPortIndex": 1,
+      "FromPortIndex": 0
+    },
+    {
+      "FromNodeId": "blend",
+      "ToNodeId": "mask",
+      "ToPortIndex": 1,
+      "FromPortIndex": 1
+    },
+    {
+      "FromNodeId": "normal",
+      "ToNodeId": "gl",
+      "ToPortIndex": 0,
+      "FromPortIndex": 0
+    }
+  ],
+  "Frames": [
+    {
+      "Id": "f1",
+      "Label": "01 / Joint mask and edges",
+      "NodeIds": [
+        "brick",
+        "faces",
+        "sdf",
+        "chamfer"
+      ],
+      "Color": "#A35E45"
+    },
+    {
+      "Id": "f2",
+      "Label": "02 / Worn clay and creeping moss",
+      "NodeIds": [
+        "grit",
+        "erosion",
+        "colonies",
+        "growth",
+        "velvet",
+        "blend",
+        "normal"
+      ],
+      "Color": "#738349"
+    },
+    {
+      "Id": "f3",
+      "Label": "03 / Image files",
+      "NodeIds": [
+        "height",
+        "distance",
+        "mask",
+        "gl"
+      ],
+      "Color": "#5480A0"
+    }
+  ],
+  "Parameters": [
+    {
+      "Key": "wear",
+      "Label": "Erosion (pixels)",
+      "Group": "Relief",
+      "Type": "Float",
+      "NodeId": "erosion",
+      "Field": "Intensity",
+      "DefaultValue": 2.8,
+      "Min": 0,
+      "Max": 10,
+      "Step": 0.1
+    },
+    {
+      "Key": "width",
+      "Label": "Bevel width (UV)",
+      "Group": "Relief",
+      "Type": "Float",
+      "NodeId": "chamfer",
+      "Field": "Width",
+      "DefaultValue": 0.014,
+      "Min": 0.003,
+      "Max": 0.045,
+      "Step": 0.001
+    },
+    {
+      "Key": "amount",
+      "Label": "Moss fill",
+      "Group": "Relief",
+      "Type": "Float",
+      "NodeId": "blend",
+      "Field": "Amount",
+      "DefaultValue": 0.42,
+      "Min": 0,
+      "Max": 1,
+      "Step": 0.01
+    }
+  ],
+  "Bookmarks": [],
+  "EditorView": {
+    "CenterX": 1807.6101,
+    "CenterY": 4096.9463,
+    "Zoom": 0.38349164
+  },
+  "EmbeddedFiles": null
+}
