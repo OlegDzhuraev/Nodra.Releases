@@ -42,13 +42,19 @@ Generate a heightfield from procedural noise, shape it with thermal and hydrauli
 
 The [`Examples`](Examples) folder in this repository contains 21 ready-to-open graphs, including procedural trees, eroded terrain, LOD and decimation, instancing, tileable noise, texture relief, Tile Sampler bricks, PBR materials, mesh-to-curve and keyframed examples.
 
-## Work visually
+## How to use basics
 
 Build reusable node graphs in the editor's **Mesh**, **Terrain**, **Texture** or **All** mode; the mode filters the Add Node menu, while one graph can still mix nodes from several domains.
 
 Nodra uses its own `.ndr` format, a JSON-based graph file. Imported meshes and images are embedded when saving, so those assets travel with the graph. Saved graphs can be reused as subgraphs or custom functions.
 
-The Preview panel follows the selected output. For a larger view, open the separate Renderer window from **File > Open Renderer** (`Shift+R`); it follows changes in the editor and supports shadows, SSAO, bloom and PNG captures. **File > Bridge to Blender** opens the evaluated Geometry Output in Blender, and **File > Export** writes meshes, terrain maps, images and flipbook sprite sheets. Graph Parameters publish chosen fields for quick tweaking, and **Window > Timeline** drives keyframes and playback.
+The Preview panel follows the selected output. For a larger view, open the separate Renderer window from **File > Open Renderer** (`Shift+R`); it follows changes in the editor and supports shadows, SSAO, Bloom and PNG captures. 
+
+**Other quick remarks:**
+- **File > Bridge to Blender** opens the evaluated Geometry Output in Blender.
+- **File > Export** writes meshes, terrain maps, images and flipbook sprite sheets. 
+- Graph Parameters publish chosen fields for quick tweaking.
+- **Window > Timeline** drives keyframes and playback.
 
 ## Import and export
 
