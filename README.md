@@ -4,9 +4,9 @@
 
 **Procedural 2D/3D generation app with a visual node editor.**
 
-Nodra is a standalone desktop app for creating procedural meshes, terrains, vegetation and textures. Connect generators and modifiers, adjust their parameters, and inspect the result in a live 3D preview. Export your geometry for use in a game engine, renderer, or 3D printing workflow.
+Nodra is a standalone desktop app for creating procedural models, terrains, materials, textures and texture flipbooks in one node-based workspace. Connect generators, modifiers and texture nodes, tune their parameters, keyframe graph fields on the Timeline, and inspect the result in a live preview. Export your work for a game engine, renderer, or 3D printing workflow.
 
-[Official website](https://nodra3d.com) | [Documentation](https://nodra3d.com/docs) | [Download](https://github.com/OlegDzhuraev/Nodra.Releases/releases) | [Unity plugin](https://github.com/OlegDzhuraev/nodra)
+[Official website](https://nodra3d.com) | [Documentation](https://nodra3d.com/docs) | [Download](https://github.com/OlegDzhuraev/Nodra.Releases/releases) | [Unity plugin](https://github.com/OlegDzhuraev/Nodra.Unity)
 
 ![Nodra's visual graph editor with connected branch and tube generators and a live 3D tree preview](docs/images/graph-editor.png)
 
@@ -14,10 +14,13 @@ Nodra is a standalone desktop app for creating procedural meshes, terrains, vege
 
 ## What you can create
 
-- **Procedural models:** start with primitives, curves; combine them mesh modifiers, subdivision and boolean operations, etc.
-- **Terrains:** build heightfields with noise and landform shapes, apply thermal or hydraulic erosion, and generate height, slope, curvature, and flow masks.
+- **Procedural models:** start with primitives and curves, then shape them with mesh modifiers, subdivision, boolean operations, decimation and instancing.
+- **Terrains:** build heightfields from noise and landform shapes, apply thermal or hydraulic erosion, and generate height, slope, curvature, flow and occlusion masks for tiled export.
 - **Vegetation and scattered geometry:** grow branches and leaves, distribute points along curves or across surfaces, and place instances with controlled rotation and scale.
-- **Surface detail and textures:** use procedural textures, vertex colors, UV projection and unwrapping, and per-point fields to control your geometry.
+- **Procedural textures:** build 2D texture graphs with seamless noise, Voronoi, gradients, Tile Sampler stamps, blur, bloom and relief nodes; bake them to 8-bit or 16-bit PNG, or 32-bit float TIFF.
+- **PBR materials:** bake Base Color, Roughness, Metalness, Normal, Emission and alpha-cutout maps with Sample Material, assign them with Materialize, and preview them on any geometry.
+- **Texture flipbooks:** keyframe graph fields on the Timeline and bake a texture graph across a frame range into a flipbook sprite sheet as a PNG atlas or PNG sequence with JSON metadata, or as GIF and lossless WebP.
+- **Reusable graphs:** save subgraphs and custom functions, publish Graph Parameters, and vary results with a Global Seed.
 
 ## Example previews
 
@@ -35,31 +38,44 @@ Generate a heightfield from procedural noise, shape it with thermal and hydrauli
 
 *Procedural terrain with thermal and hydraulic erosion and a height-based color gradient.*
 
+## Examples
+
+The [`Examples`](Examples) folder in this repository contains 21 ready-to-open graphs, including procedural trees, eroded terrain, LOD and decimation, instancing, tileable noise, texture relief, Tile Sampler bricks, PBR materials, mesh-to-curve and keyframed examples.
+
 ## Work visually
 
-Build reusable node graphs to generate procedural geometry, and export mesh results to popular formats (fbx, obj, glb).
+Build reusable node graphs in the editor's **Mesh**, **Terrain**, **Texture** or **All** mode; the mode filters the Add Node menu, while one graph can still mix nodes from several domains.
 
-Tool using its own `.ndr` format, which is based on json. Saved graphs can be reused as subgraphs. Imported meshes and textures are embedded when saving, so those assets travel with the graph.
+Nodra uses its own `.ndr` format, a JSON-based graph file. Imported meshes and images are embedded when saving, so those assets travel with the graph. Saved graphs can be reused as subgraphs or custom functions.
 
-For a larger view, open the separate Renderer window from **File > Open Renderer**. It follows changes in the editor and supports shadows, SSAO, bloom, and PNG captures.
+The Preview panel follows the selected output. For a larger view, open the separate Renderer window from **File > Open Renderer** (`Shift+R`); it follows changes in the editor and supports shadows, SSAO, bloom and PNG captures. **File > Bridge to Blender** opens the evaluated Geometry Output in Blender, and **File > Export** writes meshes, terrain maps, images and flipbook sprite sheets. Graph Parameters publish chosen fields for quick tweaking, and **Window > Timeline** drives keyframes and playback.
 
 ## Import and export
 
 | Content | Supported formats |
 | --- | --- |
-| Mesh import | Wavefront OBJ |
-| Mesh export | glTF 2.0, OBJ, binary FBX, binary STL |
-| Terrain export | 16-bit PNG or RAW heightmaps, PNG masks, normal maps, RGBA splatmaps |
-| Texture export | PNG |
+| Mesh import | Wavefront OBJ, binary FBX, glTF / GLB |
+| Image import | PNG, JPEG, BMP, TGA, PSD, GIF, HDR (Texture node); 8/16-bit PNG or RAW16 heightmaps |
+| Mesh export | glTF 2.0 (`.gltf`), OBJ, binary FBX, binary STL |
+| Terrain export | 16-bit PNG or RAW heightmaps, PNG masks, normal maps, RGBA splatmaps; tiled export from the CLI |
+| Texture export | 8-bit PNG, 16-bit PNG, 32-bit float TIFF |
+| Flipbook export | PNG atlas or PNG sequence with JSON metadata, GIF, lossless WebP |
 | Editable graphs | `.ndr` |
+
+FBX import reads binary FBX geometry only (no ASCII, materials, textures, skinning or animation). PNG outputs clamp values to 0..1 and report clipped samples; 32-bit float TIFF preserves values outside that range.
 
 ## Command-line interface
 
-Nodra CLI runs `.ndr` graphs without opening the editor. Use it to evaluate and validate graphs, export meshes and terrain maps, render PNG previews, or process folders in batches. It also provides node listings and evaluation benchmarks, with JSON output available for automation.
+Every desktop download bundles `nodra` in its `cli/` folder, and standalone CLI archives are attached to each release. `nodra` works with `.ndr` graphs headlessly: inspect, edit, validate and evaluate them; export meshes, terrain maps, images and flipbooks; render preview PNGs; compare results; check textures for seams; and drive a running editor. Every command supports `--json`, and the bundled `nodra-graph`, `nodra-textures`, `nodra-terrain` and `nodra-ui` skills let AI agents build graphs from the live node catalog.
 
 ```sh
 nodra eval demo.ndr --out demo.obj
+nodra preview demo.ndr --out demo.png --yaw 35 --pitch 25
+nodra export-images tile_sampler.ndr --out-dir maps
+nodra check-seamless tile_sampler.ndr --all-outputs --size 1024
+nodra flipbook animation_noise.ndr --node image --out noise_sheet.png --grid 8x6 --metadata
 nodra batch Examples --out-dir output --mesh gltf --render --maps
+nodra editor list --json
 ```
 
 See the [CLI cheatsheet](https://nodra3d.com/cheatsheet.html) for commands and options, or run `nodra --help`.
@@ -74,10 +90,12 @@ Download **Nodra** for your platform, or open the [release notes](https://github
 | macOS Apple Silicon | [Nodra-Standalone-0.8.6-osx-arm64.dmg](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Standalone-0.8.6-osx-arm64.dmg) — open the disk image and copy `Nodra.app` to Applications. |
 | Linux x64 | [Nodra-Standalone-0.8.6-linux-x64.tar.gz](https://github.com/OlegDzhuraev/Nodra.Releases/releases/download/v0.8.6/Nodra-Standalone-0.8.6-linux-x64.tar.gz) — extract the archive and run `Nodra.Standalone`. |
 
-Keep the accompanying libraries and resource folders with the executable. See each release's notes for the files included in that release.
+- The Windows installer installs Nodra per-user, adds a Start menu shortcut, registers `.ndr` graphs and can add `nodra` to `PATH`.
+- Standalone archives run directly; keep the accompanying libraries and resource folders with the executable.
+- Separate `Nodra-Cli-<version>-<platform>` and `Nodra-Core-<version>-<platform>` packages are attached to every release.
 
 ## About this repository
 
-This repository distributes releases of the **Nodra standalone app** and **Nodra Core**, the geometry library for integration with game and rendering engines. Core packages are named `Nodra-Core-<version>-<platform>`; choose a standalone app package if you want the visual editor.
+This repository distributes releases of the **Nodra standalone app**, the **Nodra CLI** and **Nodra Core**, the native library behind the Unity integration. Packages are named `Nodra-Standalone-<version>-<platform>`, `Nodra-Cli-<version>-<platform>` and `Nodra-Core-<version>-<platform>`; choose a standalone package if you want the visual editor.
 
-Source code is not included in this repository. For the Unity plugin's source code and integration information, visit [OlegDzhuraev/nodra](https://github.com/OlegDzhuraev/nodra).
+Source code is not included in this repository. For the Unity plugin's source code and integration information, visit [OlegDzhuraev/Nodra.Unity](https://github.com/OlegDzhuraev/Nodra.Unity).
