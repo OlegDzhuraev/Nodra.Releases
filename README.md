@@ -2,11 +2,11 @@
 
 # Nodra
 
-**Procedural 3D modeling with a visual node editor.**
+**Procedural 2D/3D generation app with a visual node editor.**
 
-Nodra is a standalone desktop app for creating procedural meshes, terrains, and vegetation. Connect generators and modifiers, adjust their parameters, and inspect the result in a live 3D preview. Export your geometry for use in a game engine, renderer, or 3D printing workflow.
+Nodra is a standalone desktop app for creating procedural meshes, terrains, vegetation and textures. Connect generators and modifiers, adjust their parameters, and inspect the result in a live 3D preview. Export your geometry for use in a game engine, renderer, or 3D printing workflow.
 
-[Official website](https://nodra3d.com) · [Download](https://github.com/OlegDzhuraev/Nodra.Releases/releases) · [Unity plugin](https://github.com/OlegDzhuraev/nodra)
+[Official website](https://nodra3d.com) | [Documentation](https://nodra3d.com/docs) | [Download](https://github.com/OlegDzhuraev/Nodra.Releases/releases) | [Unity plugin](https://github.com/OlegDzhuraev/nodra)
 
 ![Nodra's visual graph editor with connected branch and tube generators and a live 3D tree preview](docs/images/graph-editor.png)
 
@@ -14,10 +14,10 @@ Nodra is a standalone desktop app for creating procedural meshes, terrains, and 
 
 ## What you can create
 
-- **Procedural models:** start with primitives, curves, and tubes; combine them with extrusion, beveling, subdivision, booleans, and deformation.
+- **Procedural models:** start with primitives, curves; combine them mesh modifiers, subdivision and boolean operations, etc.
 - **Terrains:** build heightfields with noise and landform shapes, apply thermal or hydraulic erosion, and generate height, slope, curvature, and flow masks.
 - **Vegetation and scattered geometry:** grow branches and leaves, distribute points along curves or across surfaces, and place instances with controlled rotation and scale.
-- **Surface detail:** use procedural textures, vertex colors, UV projection and unwrapping, and per-point fields to control your geometry.
+- **Surface detail and textures:** use procedural textures, vertex colors, UV projection and unwrapping, and per-point fields to control your geometry.
 
 ## Example previews
 
